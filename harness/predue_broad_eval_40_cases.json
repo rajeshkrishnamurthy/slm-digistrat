@@ -1,0 +1,282 @@
+[
+  {
+    "case_id": "PB001",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 6,
+    "more_information": "Pre-due base with prior default behavior; keep communication controlled."
+  },
+  {
+    "case_id": "PB002",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 4,
+    "more_information": "Pre-due segment with defaulted in the past mentioned."
+  },
+  {
+    "case_id": "PB003",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 6,
+    "more_information": "Pre-due reminders. Keep this economical and non-intrusive."
+  },
+  {
+    "case_id": "PB004",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 3,
+    "more_information": "Pre-due customers. Keep communication gentle and reminder based."
+  },
+  {
+    "case_id": "PB005",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 3,
+    "more_information": "Pre-due users with past delinquency history."
+  },
+  {
+    "case_id": "PB006",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due reminders. Keep this economical and non-intrusive."
+  },
+  {
+    "case_id": "PB007",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 4,
+    "more_information": "Pre-due reminders. Keep this economical and non-intrusive."
+  },
+  {
+    "case_id": "PB008",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due base with prior default behavior; keep communication controlled."
+  },
+  {
+    "case_id": "PB009",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 7,
+    "more_information": "Pre-due pool. Soft reminders only."
+  },
+  {
+    "case_id": "PB010",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 6,
+    "more_information": "Pre-due campaign. Keep tone gentle and practical."
+  },
+  {
+    "case_id": "PB011",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 4,
+    "more_information": "Pre-due base with prior default behavior; keep communication controlled."
+  },
+  {
+    "case_id": "PB012",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 3,
+    "more_information": "Pre-due segment with defaulted in the past mentioned."
+  },
+  {
+    "case_id": "PB013",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due reminders. Keep this economical and non-intrusive."
+  },
+  {
+    "case_id": "PB014",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due segment. Keep costs low and reminders polite."
+  },
+  {
+    "case_id": "PB015",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due with history of default in past cycles."
+  },
+  {
+    "case_id": "PB016",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 3,
+    "more_information": "Pre-due reminders. Keep this economical and non-intrusive."
+  },
+  {
+    "case_id": "PB017",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 7,
+    "more_information": "Pre-due users with past delinquency history."
+  },
+  {
+    "case_id": "PB018",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 6,
+    "more_information": "Pre-due users with past delinquency history."
+  },
+  {
+    "case_id": "PB019",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 7,
+    "more_information": "Pre-due segment with defaulted in the past mentioned."
+  },
+  {
+    "case_id": "PB020",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 7,
+    "more_information": "Pre-due segment with defaulted in the past mentioned."
+  },
+  {
+    "case_id": "PB021",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due base with prior default behavior; keep communication controlled."
+  },
+  {
+    "case_id": "PB022",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 4,
+    "more_information": "Pre-due users with past delinquency history."
+  },
+  {
+    "case_id": "PB023",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 6,
+    "more_information": "Pre-due segment with defaulted in the past mentioned."
+  },
+  {
+    "case_id": "PB024",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due reminders. Keep this economical and non-intrusive."
+  },
+  {
+    "case_id": "PB025",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 6,
+    "more_information": "Pre-due with history of default in past cycles."
+  },
+  {
+    "case_id": "PB026",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due users with past delinquency history."
+  },
+  {
+    "case_id": "PB027",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 6,
+    "more_information": "Pre-due segment with defaulted in the past mentioned."
+  },
+  {
+    "case_id": "PB028",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 4,
+    "more_information": "Pre-due campaign. Keep tone gentle and practical."
+  },
+  {
+    "case_id": "PB029",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due users with past delinquency history."
+  },
+  {
+    "case_id": "PB030",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due campaign. Keep tone gentle and practical."
+  },
+  {
+    "case_id": "PB031",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 4,
+    "more_information": "Pre-due segment. Keep costs low and reminders polite."
+  },
+  {
+    "case_id": "PB032",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 6,
+    "more_information": "Pre-due campaign. Keep tone gentle and practical."
+  },
+  {
+    "case_id": "PB033",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 4,
+    "more_information": "Pre-due base with prior default behavior; keep communication controlled."
+  },
+  {
+    "case_id": "PB034",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 6,
+    "more_information": "Pre-due reminders. Keep this economical and non-intrusive."
+  },
+  {
+    "case_id": "PB035",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due users with past delinquency history."
+  },
+  {
+    "case_id": "PB036",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due customers. Keep communication gentle and reminder based."
+  },
+  {
+    "case_id": "PB037",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 7,
+    "more_information": "Pre-due users with past delinquency history."
+  },
+  {
+    "case_id": "PB038",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 7,
+    "more_information": "Pre-due reminders. Keep this economical and non-intrusive."
+  },
+  {
+    "case_id": "PB039",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 3,
+    "more_information": "Pre-due with history of default in past cycles."
+  },
+  {
+    "case_id": "PB040",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due segment with defaulted in the past mentioned."
+  }
+]

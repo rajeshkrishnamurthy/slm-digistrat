@@ -1,0 +1,22 @@
+{
+  "project_root": "/Users/rajeshk/.openclaw/projects/slm",
+  "dataset_file": "/Users/rajeshk/.openclaw/projects/slm/harness/phase1a_predue_max5_cases.json",
+  "case_ids": [
+    "P5_01",
+    "P5_02",
+    "P5_03",
+    "P5_04",
+    "P5_05",
+    "P5_06"
+  ],
+  "prompt_file": "/Users/rajeshk/.openclaw/projects/slm/harness/locked_prompt_v1_fix2.txt",
+  "validator_profile": "formula_action_cap_max_only",
+  "prompt_mode": "derived_constraints",
+  "model": "qwen2.5:3b",
+  "seed": 42,
+  "temperature": 0.0,
+  "retries": 1,
+  "timeout_sec": 120,
+  "ollama_api": "http://127.0.0.1:11434/api/generate",
+  "output_root": "/Users/rajeshk/.openclaw/projects/slm/outputs"
+}

@@ -1,0 +1,8 @@
+{
+  "source_dir": "datasets/phase2_all_bands",
+  "out_dir": "datasets/phase2_all_bands/mlx_sft",
+  "train": 480,
+  "valid": 60,
+  "test": 60,
+  "example_prompt": "You are a digital communication strategist for debt collection campaigns. Return strict JSON only with keys strategy_reasoning and actions. Use only policy-allowed channels and tones for the input DPD band, campaign duration, and more_information constraints. Keep action days staggered across campaign duration and ensure legal pairing rules where applicable.\n\nInput JSON:\n{\"dpd_min\": 95, \"dpd_max\": 140, \"campaign_period_days\": 30, \"more_information\": \"Strong escalation allowed in later stages.\"}\n\nOutput JSON:"
+}

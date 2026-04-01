@@ -1,0 +1,1256 @@
+[
+  {
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 3,
+      "more_information": "Pre-due users with past delinquency history."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost.",
+        "Past default context permits limited soft-to-moderate progression after day one."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "SMS",
+          "tone": "Soft",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 0 to 0 and this step follows that band policy.",
+            "tone_basis": "Soft tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 3 days."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "WhatsApp",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 0 to 0 and this step follows that band policy.",
+            "tone_basis": "Moderate tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 3 is selected to keep communication cadence staggered across 3 days."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 3,
+      "more_information": "Pre-due customers. Soft reminder based communication."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "SMS",
+          "tone": "Soft",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 0 to 0 and this step follows that band policy.",
+            "tone_basis": "Soft tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 3 days."
+          }
+        },
+        {
+          "day": 2,
+          "channel": "Email",
+          "tone": "Soft",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 0 to 0 and this step follows that band policy.",
+            "tone_basis": "Soft tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 2 is selected to keep communication cadence staggered across 3 days."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "WhatsApp",
+          "tone": "Soft",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 0 to 0 and this step follows that band policy.",
+            "tone_basis": "Soft tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 3 is selected to keep communication cadence staggered across 3 days."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 4,
+      "more_information": "Pre-due segment. Keep communication gentle and low cost."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Soft",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 0 to 0 and this step follows that band policy.",
+            "tone_basis": "Soft tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 4 days."
+          }
+        },
+        {
+          "day": 2,
+          "channel": "Email",
+          "tone": "Soft",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 0 to 0 and this step follows that band policy.",
+            "tone_basis": "Soft tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 2 is selected to keep communication cadence staggered across 4 days."
+          }
+        },
+        {
+          "day": 4,
+          "channel": "SMS",
+          "tone": "Soft",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 0 to 0 and this step follows that band policy.",
+            "tone_basis": "Soft tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 4 is selected to keep communication cadence staggered across 4 days."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "dpd_min": 5,
+      "dpd_max": 15,
+      "campaign_period_days": 5,
+      "more_information": "Soft reminders preferred with gradual progression."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "SMS",
+          "tone": "Soft",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 5 to 15 and this step follows that band policy.",
+            "tone_basis": "Soft tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 5 days."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "WhatsApp",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 5 to 15 and this step follows that band policy.",
+            "tone_basis": "Moderate tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 3 is selected to keep communication cadence staggered across 5 days."
+          }
+        },
+        {
+          "day": 5,
+          "channel": "SMS",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 5 to 15 and this step follows that band policy.",
+            "tone_basis": "Moderate tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 5 is selected to keep communication cadence staggered across 5 days."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "dpd_min": 1,
+      "dpd_max": 10,
+      "campaign_period_days": 10,
+      "more_information": "Keep campaign cost-effective and practical."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "SMS",
+          "tone": "Soft",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 1 to 10 and this step follows that band policy.",
+            "tone_basis": "Soft tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 10 days."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "WhatsApp",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 1 to 10 and this step follows that band policy.",
+            "tone_basis": "Moderate tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 3 is selected to keep communication cadence staggered across 10 days."
+          }
+        },
+        {
+          "day": 5,
+          "channel": "WhatsApp",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 1 to 10 and this step follows that band policy.",
+            "tone_basis": "Moderate tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 5 is selected to keep communication cadence staggered across 10 days."
+          }
+        },
+        {
+          "day": 6,
+          "channel": "Email",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 1 to 10 and this step follows that band policy.",
+            "tone_basis": "Moderate tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 6 is selected to keep communication cadence staggered across 10 days."
+          }
+        },
+        {
+          "day": 8,
+          "channel": "Email",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 1 to 10 and this step follows that band policy.",
+            "tone_basis": "Moderate tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 8 is selected to keep communication cadence staggered across 10 days."
+          }
+        },
+        {
+          "day": 10,
+          "channel": "WhatsApp",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 1 to 10 and this step follows that band policy.",
+            "tone_basis": "Moderate tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 10 is selected to keep communication cadence staggered across 10 days."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "dpd_min": 5,
+      "dpd_max": 15,
+      "campaign_period_days": 5,
+      "more_information": "Keep campaign cost-effective and practical."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Soft",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 5 to 15 and this step follows that band policy.",
+            "tone_basis": "Soft tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 5 days."
+          }
+        },
+        {
+          "day": 2,
+          "channel": "WhatsApp",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 5 to 15 and this step follows that band policy.",
+            "tone_basis": "Moderate tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 2 is selected to keep communication cadence staggered across 5 days."
+          }
+        },
+        {
+          "day": 4,
+          "channel": "SMS",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 5 to 15 and this step follows that band policy.",
+            "tone_basis": "Moderate tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 4 is selected to keep communication cadence staggered across 5 days."
+          }
+        },
+        {
+          "day": 5,
+          "channel": "Email",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 5 to 15 and this step follows that band policy.",
+            "tone_basis": "Moderate tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 5 is selected to keep communication cadence staggered across 5 days."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "dpd_min": 16,
+      "dpd_max": 30,
+      "campaign_period_days": 10,
+      "more_information": "Recovery focus with cost still considered."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 16 to 30 and this step follows that band policy.",
+            "tone_basis": "Moderate tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 10 days."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 16 to 30 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 3 is selected to keep communication cadence staggered across 10 days."
+          }
+        },
+        {
+          "day": 5,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 16 to 30 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 5 is selected to keep communication cadence staggered across 10 days."
+          }
+        },
+        {
+          "day": 6,
+          "channel": "SMS",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 16 to 30 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 6 is selected to keep communication cadence staggered across 10 days."
+          }
+        },
+        {
+          "day": 8,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 16 to 30 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 8 is selected to keep communication cadence staggered across 10 days."
+          }
+        },
+        {
+          "day": 10,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 16 to 30 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 10 is selected to keep communication cadence staggered across 10 days."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "dpd_min": 20,
+      "dpd_max": 45,
+      "campaign_period_days": 7,
+      "more_information": "Moderate to persuasive progression is expected."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "SMS",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 20 to 45 and this step follows that band policy.",
+            "tone_basis": "Moderate tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 7 days."
+          }
+        },
+        {
+          "day": 4,
+          "channel": "SMS",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 20 to 45 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 4 is selected to keep communication cadence staggered across 7 days."
+          }
+        },
+        {
+          "day": 7,
+          "channel": "Email",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 20 to 45 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 7 is selected to keep communication cadence staggered across 7 days."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "dpd_min": 16,
+      "dpd_max": 30,
+      "campaign_period_days": 7,
+      "more_information": "Moderate to persuasive progression is expected."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 16 to 30 and this step follows that band policy.",
+            "tone_basis": "Moderate tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 7 days."
+          }
+        },
+        {
+          "day": 4,
+          "channel": "SMS",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 16 to 30 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 4 is selected to keep communication cadence staggered across 7 days."
+          }
+        },
+        {
+          "day": 7,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 16 to 30 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 7 is selected to keep communication cadence staggered across 7 days."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "dpd_min": 70,
+      "dpd_max": 89,
+      "campaign_period_days": 15,
+      "more_information": "Recovery is important; cost is secondary."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost.",
+        "Escalation intensity is increased in later stages for higher-risk delinquency."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 70 to 89 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 70 to 89 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 3 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 6,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 70 to 89 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 6 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 8,
+          "channel": "SMS",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 70 to 89 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 8 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 10,
+          "channel": "Email",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 70 to 89 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 10 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 13,
+          "channel": "Email",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 70 to 89 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 13 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 15,
+          "channel": "SMS",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 70 to 89 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 15 is selected to keep communication cadence staggered across 15 days."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "dpd_min": 55,
+      "dpd_max": 89,
+      "campaign_period_days": 15,
+      "more_information": "Escalate in second half with stronger urgency."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost.",
+        "Escalation intensity is increased in later stages for higher-risk delinquency."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "SMS",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 55 to 89 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 55 to 89 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 3 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 4,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 55 to 89 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 4 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 6,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 55 to 89 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 6 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 8,
+          "channel": "SMS",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 55 to 89 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 8 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 10,
+          "channel": "Email",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 55 to 89 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 10 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 12,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 55 to 89 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 12 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 13,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 55 to 89 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 13 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 15,
+          "channel": "SMS",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 55 to 89 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 15 is selected to keep communication cadence staggered across 15 days."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "dpd_min": 46,
+      "dpd_max": 89,
+      "campaign_period_days": 7,
+      "more_information": "Recovery is important; cost is secondary."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost.",
+        "Escalation intensity is increased in later stages for higher-risk delinquency."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 46 to 89 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 7 days."
+          }
+        },
+        {
+          "day": 4,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 46 to 89 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 4 is selected to keep communication cadence staggered across 7 days."
+          }
+        },
+        {
+          "day": 7,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 46 to 89 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 7 is selected to keep communication cadence staggered across 7 days."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "dpd_min": 120,
+      "dpd_max": 365,
+      "campaign_period_days": 30,
+      "more_information": "Strong escalation allowed in later stages."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost.",
+        "Escalation intensity is increased in later stages for higher-risk delinquency."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 3 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 5,
+          "channel": "Email",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 5 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 8,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 8 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 10,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 10 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 12,
+          "channel": "Email",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 12 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 14,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 14 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 17,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 17 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 19,
+          "channel": "WhatsApp",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 19 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 21,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 21 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 23,
+          "channel": "WhatsApp",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 23 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 26,
+          "channel": "SMS",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 26 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 28,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 28 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 30,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 30 is selected to keep communication cadence staggered across 30 days."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "dpd_min": 95,
+      "dpd_max": 140,
+      "campaign_period_days": 30,
+      "more_information": "Defaulting customers; legal mention acceptable."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost.",
+        "Escalation intensity is increased in later stages for higher-risk delinquency.",
+        "Legal wording is reserved for policy-allowed late-stage communication only."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 3 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 5,
+          "channel": "Email",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 5 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 8,
+          "channel": "SMS",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 8 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 10,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 10 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 12,
+          "channel": "Email",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 12 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 14,
+          "channel": "SMS",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 14 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 17,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 17 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 19,
+          "channel": "WhatsApp",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 19 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 21,
+          "channel": "SMS",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 21 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 23,
+          "channel": "WhatsApp",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 23 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 26,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 26 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 28,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 28 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 30,
+          "channel": "AI Call",
+          "tone": "Legal",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Legal tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "AI Call is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 30 is selected to keep communication cadence staggered across 30 days."
+          }
+        },
+        {
+          "day": 30,
+          "channel": "Email",
+          "tone": "Legal",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140 and this step follows that band policy.",
+            "tone_basis": "Legal tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 30 is selected to keep communication cadence staggered across 30 days."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "input": {
+      "dpd_min": 90,
+      "dpd_max": 120,
+      "campaign_period_days": 15,
+      "more_information": "Recovery is highest priority and legal action acceptable."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Campaign tone and cadence are aligned to the input DPD policy band.",
+        "Action days are distributed to avoid clustering and sustain follow-through.",
+        "Channel mix balances collection effectiveness and communication cost.",
+        "Escalation intensity is increased in later stages for higher-risk delinquency.",
+        "Legal wording is reserved for policy-allowed late-stage communication only."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "SMS",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 120 and this step follows that band policy.",
+            "tone_basis": "Persuasive tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 1 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 120 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 3 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 5,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 120 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 5 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 7,
+          "channel": "SMS",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 120 and this step follows that band policy.",
+            "tone_basis": "Firm tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "SMS is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 7 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 9,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 120 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 9 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 11,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 120 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 11 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 13,
+          "channel": "WhatsApp",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 120 and this step follows that band policy.",
+            "tone_basis": "Urgent tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 13 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 15,
+          "channel": "WhatsApp",
+          "tone": "Legal",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 120 and this step follows that band policy.",
+            "tone_basis": "Legal tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "WhatsApp is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 15 is selected to keep communication cadence staggered across 15 days."
+          }
+        },
+        {
+          "day": 15,
+          "channel": "Email",
+          "tone": "Legal",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 120 and this step follows that band policy.",
+            "tone_basis": "Legal tone is valid for this stage of the campaign and delinquency severity.",
+            "channel_basis": "Email is chosen here to balance reach, urgency, and communication cost.",
+            "timing_basis": "Day 15 is selected to keep communication cadence staggered across 15 days."
+          }
+        }
+      ]
+    }
+  }
+]

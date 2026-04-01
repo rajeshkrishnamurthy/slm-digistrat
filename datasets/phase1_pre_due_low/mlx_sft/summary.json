@@ -1,0 +1,8 @@
+{
+  "source_dir": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase1_pre_due_low",
+  "out_dir": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase1_pre_due_low/mlx_sft",
+  "train": 95,
+  "valid": 11,
+  "test": 13,
+  "example_prompt": "You are a digital communication strategist for debt collection campaigns. Return strict JSON only with keys strategy_reasoning and actions. Use only allowed channels and tones for pre_due and low DPD campaigns. Keep action days staggered across campaign duration.\n\nInput JSON:\n{\"dpd_min\": 1, \"dpd_max\": 15, \"campaign_period_days\": 5, \"more_information\": \"Low DPD reminders with practical cadence.\"}\n\nOutput JSON:"
+}

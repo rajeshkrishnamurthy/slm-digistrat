@@ -1,0 +1,38 @@
+[
+  {
+    "case_id": "Case_1",
+    "dpd_min": 0,
+    "dpd_max": 30,
+    "campaign_period_days": 7,
+    "more_information": "Keep it cost-effective."
+  },
+  {
+    "case_id": "Case_2",
+    "dpd_min": 15,
+    "dpd_max": 45,
+    "campaign_period_days": 10,
+    "more_information": "Feel free to move to a firm tone at some point in the campaign if that helps."
+  },
+  {
+    "case_id": "Case_3",
+    "dpd_min": 45,
+    "dpd_max": 90,
+    "campaign_period_days": 15,
+    "more_information": "Recovery is most important; cost is a secondary consideration."
+  },
+  {
+    "case_id": "Case_4",
+    "dpd_min": 90,
+    "dpd_max": 365,
+    "campaign_period_days": 30,
+    "more_information": "These are defaulting customers and can affect bank financials. Legal mention is acceptable."
+  },
+  {
+    "case_id": "Case_5",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "These are pre-due customers, so be very gentle in tone while communicating. Keep the costs very low.",
+    "assumption_note": "User provided empty max; set dpd_max=0 for pre-due scope."
+  }
+]

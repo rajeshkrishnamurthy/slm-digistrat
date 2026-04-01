@@ -1,0 +1,34 @@
+{
+  "project_root": "/Users/rajeshk/.openclaw/projects/slm",
+  "dataset_file": "/Users/rajeshk/.openclaw/projects/slm/harness/locked_cases.json",
+  "case_ids": [
+    "B001",
+    "B002",
+    "B003",
+    "B004",
+    "B005",
+    "B006",
+    "B007",
+    "B008",
+    "B011"
+  ],
+  "prompt_file": "/Users/rajeshk/.openclaw/projects/slm/harness/locked_prompt_v1_fix4.txt",
+  "validator_profile": "formula_action_cap_max_only",
+  "prompt_mode": "derived_constraints",
+  "model": "qwen2.5:3b",
+  "seed": 42,
+  "temperature": 0.0,
+  "retries": 1,
+  "timeout_sec": 120,
+  "ollama_api": "http://127.0.0.1:11434/api/generate",
+  "output_root": "/Users/rajeshk/.openclaw/projects/slm/outputs",
+  "run_label": "candidate_v1_fix4_gate_single",
+  "locked_prompt_file": "/Users/rajeshk/.openclaw/projects/slm/harness/locked_prompt.txt",
+  "locked_cases_file": "/Users/rajeshk/.openclaw/projects/slm/harness/locked_cases.json",
+  "locked_validator_profile_file": "/Users/rajeshk/.openclaw/projects/slm/harness/locked_validator_profile.json",
+  "fast_case_ids": [
+    "B002",
+    "B003",
+    "B001"
+  ]
+}

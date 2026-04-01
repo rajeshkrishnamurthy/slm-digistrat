@@ -1,0 +1,18 @@
+{
+  "scope": "phase1_pre_due_low",
+  "seed": 42,
+  "gold_count": 7,
+  "skipped_non_schema_gold_rows": 2,
+  "synthetic_count": 112,
+  "total_count": 119,
+  "train_count": 95,
+  "dev_count": 11,
+  "eval_count": 13,
+  "files": {
+    "gold": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase1_pre_due_low/gold_phase1.jsonl",
+    "synthetic": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase1_pre_due_low/synthetic_phase1.jsonl",
+    "train": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase1_pre_due_low/train_phase1.jsonl",
+    "dev": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase1_pre_due_low/dev_phase1.jsonl",
+    "eval": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase1_pre_due_low/eval_phase1_holdout.jsonl"
+  }
+}

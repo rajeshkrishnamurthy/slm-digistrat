@@ -1,0 +1,55 @@
+{
+  "name": "canonical_baseline_phase1a_predue_max5",
+  "version": "2026-03-31",
+  "project_root": "/Users/rajeshk/.openclaw/projects/slm",
+  "objective_scope": "pre_due_and_low_dpd_learning_track",
+  "benchmark_scope": {
+    "freeze_eval_file": "/Users/rajeshk/.openclaw/projects/slm/harness/frozen_phase1a_predue_max5_eval.json",
+    "dataset_file": "/Users/rajeshk/.openclaw/projects/slm/harness/phase1a_predue_max5_cases.json",
+    "case_ids": [
+      "P5_01",
+      "P5_02",
+      "P5_03",
+      "P5_04",
+      "P5_05",
+      "P5_06"
+    ]
+  },
+  "model_target": {
+    "runtime": "modal_hf_peft",
+    "base_model": "Qwen/Qwen2.5-3B-Instruct",
+    "adapter_volume": "slm-peft-adapters",
+    "adapter_volume_path": "/root/adapters/modal_peft_predue_reasonvar_r1"
+  },
+  "prompt": {
+    "prompt_mode": "concise",
+    "prompt_file_if_long_mode": "/Users/rajeshk/.openclaw/projects/slm/harness/locked_prompt_v1_fix2.txt"
+  },
+  "validator": {
+    "validator_module": "/Users/rajeshk/.openclaw/projects/slm/scripts/validate_campaign_output.py",
+    "validator_profile": "formula_action_cap_max_only"
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "seed": 42,
+    "eval_max_new_tokens": 500,
+    "timeout_sec": 120
+  },
+  "run_defaults": {
+    "mode": "eval_only",
+    "run_label_prefix": "canonical_baseline_eval",
+    "output_root": "/Users/rajeshk/.openclaw/projects/slm/outputs"
+  },
+  "metrics": {
+    "contract_pass_required": true,
+    "track": [
+      "contract_pass_rate",
+      "moderate_emergence",
+      "moderate_noise"
+    ]
+  },
+  "notes": [
+    "This file is the canonical frozen baseline manifest for comparison runs.",
+    "Do not change this file without explicit user approval."
+  ]
+}

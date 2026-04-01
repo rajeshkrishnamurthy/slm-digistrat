@@ -1,0 +1,37 @@
+[
+  {
+    "case_id": "Case_6",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 7,
+    "more_information": "Keep it cost-effective."
+  },
+  {
+    "case_id": "Case_7",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "These are pre-due customers with past defaults. Keep costs very low."
+  },
+  {
+    "case_id": "Case_8",
+    "dpd_min": 15,
+    "dpd_max": 45,
+    "campaign_period_days": 10,
+    "more_information": "Move to firm tone in the latter part only if required."
+  },
+  {
+    "case_id": "Case_9",
+    "dpd_min": 60,
+    "dpd_max": 120,
+    "campaign_period_days": 15,
+    "more_information": "Recovery is important. Start conservatively and escalate in later days if needed."
+  },
+  {
+    "case_id": "Case_10",
+    "dpd_min": 120,
+    "dpd_max": 365,
+    "campaign_period_days": 30,
+    "more_information": "These are severe defaults and legal mention is acceptable in later stages."
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "case_id": "B001",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due customers. Keep tone soft and keep costs very low."
+  },
+  {
+    "case_id": "B002",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 7,
+    "more_information": "Pre-due segment with past defaults mentioned. Soft to moderate only in later days."
+  },
+  {
+    "case_id": "B003",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 10,
+    "more_information": "Pre-due reminders only. Minimize cost."
+  },
+  {
+    "case_id": "B004",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 15,
+    "more_information": "Pre-due campaign. Keep communication gentle and economical."
+  },
+  {
+    "case_id": "B005",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 30,
+    "more_information": "Pre-due long horizon. No aggressive language."
+  },
+  {
+    "case_id": "B006",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due with history of default in past cycles. Cost still low priority."
+  },
+  {
+    "case_id": "B007",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 5,
+    "more_information": "Low DPD. Keep it cost-effective."
+  },
+  {
+    "case_id": "B008",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 7,
+    "more_information": "Low DPD outreach. Soft reminders preferred."
+  },
+  {
+    "case_id": "B011",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 30,
+    "more_information": "Low DPD long campaign. Avoid over-spam."
+  }
+]

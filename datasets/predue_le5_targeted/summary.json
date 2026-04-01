@@ -1,0 +1,14 @@
+{
+  "scope": "predue_le5_targeted",
+  "seed": 42,
+  "total_count": 160,
+  "train_count": 120,
+  "dev_count": 20,
+  "eval_count": 20,
+  "files": {
+    "all": "/Users/rajeshk/.openclaw/projects/slm/datasets/predue_le5_targeted/all.jsonl",
+    "train": "/Users/rajeshk/.openclaw/projects/slm/datasets/predue_le5_targeted/train.jsonl",
+    "dev": "/Users/rajeshk/.openclaw/projects/slm/datasets/predue_le5_targeted/dev.jsonl",
+    "eval": "/Users/rajeshk/.openclaw/projects/slm/datasets/predue_le5_targeted/eval_holdout.jsonl"
+  }
+}

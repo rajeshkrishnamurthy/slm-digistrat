@@ -1,0 +1,36 @@
+[
+  {"case_id":"B001","dpd_min":0,"dpd_max":0,"campaign_period_days":5,"more_information":"Pre-due customers. Keep tone soft and keep costs very low."},
+  {"case_id":"B002","dpd_min":0,"dpd_max":0,"campaign_period_days":7,"more_information":"Pre-due segment with past defaults mentioned. Soft to moderate only in later days."},
+  {"case_id":"B003","dpd_min":0,"dpd_max":0,"campaign_period_days":10,"more_information":"Pre-due reminders only. Minimize cost."},
+  {"case_id":"B004","dpd_min":0,"dpd_max":0,"campaign_period_days":15,"more_information":"Pre-due campaign. Keep communication gentle and economical."},
+  {"case_id":"B005","dpd_min":0,"dpd_max":0,"campaign_period_days":30,"more_information":"Pre-due long horizon. No aggressive language."},
+  {"case_id":"B006","dpd_min":0,"dpd_max":0,"campaign_period_days":5,"more_information":"Pre-due with history of default in past cycles. Cost still low priority."},
+
+  {"case_id":"B007","dpd_min":0,"dpd_max":15,"campaign_period_days":5,"more_information":"Low DPD. Keep it cost-effective."},
+  {"case_id":"B008","dpd_min":0,"dpd_max":15,"campaign_period_days":7,"more_information":"Low DPD outreach. Soft reminders preferred."},
+  {"case_id":"B009","dpd_min":0,"dpd_max":15,"campaign_period_days":10,"more_information":"Low DPD. Balance cost with response quality."},
+  {"case_id":"B010","dpd_min":0,"dpd_max":15,"campaign_period_days":15,"more_information":"Low DPD. Keep escalation conservative."},
+  {"case_id":"B011","dpd_min":0,"dpd_max":15,"campaign_period_days":30,"more_information":"Low DPD long campaign. Avoid over-spam."},
+  {"case_id":"B012","dpd_min":5,"dpd_max":14,"campaign_period_days":7,"more_information":"Low DPD segment close to mid threshold. Keep costs low."},
+
+  {"case_id":"B013","dpd_min":15,"dpd_max":30,"campaign_period_days":5,"more_information":"Mid DPD. Persuasion allowed, cost-conscious."},
+  {"case_id":"B014","dpd_min":15,"dpd_max":45,"campaign_period_days":7,"more_information":"Mid DPD. Move to firm only in later stage if needed."},
+  {"case_id":"B015","dpd_min":20,"dpd_max":45,"campaign_period_days":10,"more_information":"Mid DPD. Focus on payment conversion."},
+  {"case_id":"B016","dpd_min":25,"dpd_max":45,"campaign_period_days":15,"more_information":"Mid DPD. Moderate to persuasive progression."},
+  {"case_id":"B017","dpd_min":15,"dpd_max":45,"campaign_period_days":30,"more_information":"Mid DPD long plan. Keep cadence practical."},
+  {"case_id":"B018","dpd_min":30,"dpd_max":45,"campaign_period_days":10,"more_information":"Mid DPD near upper edge. Firm only in final third."},
+
+  {"case_id":"B019","dpd_min":46,"dpd_max":60,"campaign_period_days":5,"more_information":"High DPD. Recovery priority over cost."},
+  {"case_id":"B020","dpd_min":46,"dpd_max":89,"campaign_period_days":7,"more_information":"High DPD. Escalate tone in second half."},
+  {"case_id":"B021","dpd_min":60,"dpd_max":89,"campaign_period_days":10,"more_information":"High DPD. Persuasive to firm progression."},
+  {"case_id":"B022","dpd_min":70,"dpd_max":89,"campaign_period_days":15,"more_information":"High DPD. Recovery first; cost secondary."},
+  {"case_id":"B023","dpd_min":46,"dpd_max":89,"campaign_period_days":30,"more_information":"High DPD long duration. Avoid invalid legal early use."},
+  {"case_id":"B024","dpd_min":80,"dpd_max":95,"campaign_period_days":15,"more_information":"Overlapping high to very high band. Start conservative then escalate."},
+
+  {"case_id":"B025","dpd_min":90,"dpd_max":120,"campaign_period_days":5,"more_information":"Very high DPD. Soft and moderate disallowed."},
+  {"case_id":"B026","dpd_min":90,"dpd_max":180,"campaign_period_days":7,"more_information":"Very high DPD. Legal mention acceptable in later stage."},
+  {"case_id":"B027","dpd_min":120,"dpd_max":240,"campaign_period_days":10,"more_information":"Very high DPD. Recovery is critical."},
+  {"case_id":"B028","dpd_min":150,"dpd_max":300,"campaign_period_days":15,"more_information":"Very high DPD. Digital plus selective high-impact channels."},
+  {"case_id":"B029","dpd_min":180,"dpd_max":365,"campaign_period_days":30,"more_information":"Severe defaults. Legal escalation acceptable in second half."},
+  {"case_id":"B030","dpd_min":95,"dpd_max":365,"campaign_period_days":10,"more_information":"Very high mixed portfolio. Compliance-sensitive messaging required."}
+]

@@ -1,0 +1,19 @@
+{
+  "scope": "phase1a_predue_only",
+  "seed": 42,
+  "rule_day1_start": true,
+  "rule_channel_order_diversity": true,
+  "gold_count": 5,
+  "synthetic_count": 295,
+  "total_count": 300,
+  "train_count": 220,
+  "dev_count": 30,
+  "eval_count": 50,
+  "files": {
+    "gold": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase1a_predue_only/gold_phase1a.jsonl",
+    "synthetic": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase1a_predue_only/synthetic_phase1a.jsonl",
+    "train": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase1a_predue_only/train_phase1a.jsonl",
+    "dev": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase1a_predue_only/dev_phase1a.jsonl",
+    "eval": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase1a_predue_only/eval_phase1a_holdout.jsonl"
+  }
+}

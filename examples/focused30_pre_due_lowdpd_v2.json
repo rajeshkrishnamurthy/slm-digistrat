@@ -1,0 +1,212 @@
+[
+  {
+    "case_id": "PL001",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due customers. Keep tone soft and keep costs very low."
+  },
+  {
+    "case_id": "PL002",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due with past defaults mentioned. Soft to moderate only in later days."
+  },
+  {
+    "case_id": "PL003",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due reminders only. Minimize cost."
+  },
+  {
+    "case_id": "PL004",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due with history of default in past cycles. Cost still low priority."
+  },
+  {
+    "case_id": "PL005",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due outreach. Keep communication gentle and cost-effective."
+  },
+  {
+    "case_id": "PL006",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 7,
+    "more_information": "Pre-due customers. Keep tone soft and keep costs very low."
+  },
+  {
+    "case_id": "PL007",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 7,
+    "more_information": "Pre-due with past defaults mentioned. Soft to moderate only in later days."
+  },
+  {
+    "case_id": "PL008",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 7,
+    "more_information": "Pre-due reminders only. Minimize cost."
+  },
+  {
+    "case_id": "PL009",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 7,
+    "more_information": "Pre-due with history of default in past cycles. Cost still low priority."
+  },
+  {
+    "case_id": "PL010",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 7,
+    "more_information": "Pre-due outreach. Keep communication gentle and cost-effective."
+  },
+  {
+    "case_id": "PL011",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 10,
+    "more_information": "Pre-due customers. Keep tone soft and keep costs very low."
+  },
+  {
+    "case_id": "PL012",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 10,
+    "more_information": "Pre-due with past defaults mentioned. Soft to moderate only in later days."
+  },
+  {
+    "case_id": "PL013",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 10,
+    "more_information": "Pre-due reminders only. Minimize cost."
+  },
+  {
+    "case_id": "PL014",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 10,
+    "more_information": "Pre-due with history of default in past cycles. Cost still low priority."
+  },
+  {
+    "case_id": "PL015",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 10,
+    "more_information": "Pre-due outreach. Keep communication gentle and cost-effective."
+  },
+  {
+    "case_id": "PL016",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 5,
+    "more_information": "Low DPD. Keep it cost-effective."
+  },
+  {
+    "case_id": "PL017",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 5,
+    "more_information": "Low DPD outreach. Soft reminders preferred."
+  },
+  {
+    "case_id": "PL018",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 5,
+    "more_information": "Low DPD. Balance cost with response quality."
+  },
+  {
+    "case_id": "PL019",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 5,
+    "more_information": "Low DPD. Keep escalation conservative."
+  },
+  {
+    "case_id": "PL020",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 5,
+    "more_information": "Low DPD with mild urgency near campaign end if needed."
+  },
+  {
+    "case_id": "PL021",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 7,
+    "more_information": "Low DPD. Keep it cost-effective."
+  },
+  {
+    "case_id": "PL022",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 7,
+    "more_information": "Low DPD outreach. Soft reminders preferred."
+  },
+  {
+    "case_id": "PL023",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 7,
+    "more_information": "Low DPD. Balance cost with response quality."
+  },
+  {
+    "case_id": "PL024",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 7,
+    "more_information": "Low DPD. Keep escalation conservative."
+  },
+  {
+    "case_id": "PL025",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 7,
+    "more_information": "Low DPD with mild urgency near campaign end if needed."
+  },
+  {
+    "case_id": "PL026",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 10,
+    "more_information": "Low DPD. Keep it cost-effective."
+  },
+  {
+    "case_id": "PL027",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 10,
+    "more_information": "Low DPD outreach. Soft reminders preferred."
+  },
+  {
+    "case_id": "PL028",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 10,
+    "more_information": "Low DPD. Balance cost with response quality."
+  },
+  {
+    "case_id": "PL029",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 10,
+    "more_information": "Low DPD. Keep escalation conservative."
+  },
+  {
+    "case_id": "PL030",
+    "dpd_min": 0,
+    "dpd_max": 15,
+    "campaign_period_days": 10,
+    "more_information": "Low DPD with mild urgency near campaign end if needed."
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "scope": "predue_le5_reasoning_variants",
+  "seed": 42,
+  "train_count": 360,
+  "dev_count": 40,
+  "eval_count": 20,
+  "total_count": 420,
+  "files": {
+    "train": "/Users/rajeshk/.openclaw/projects/slm/datasets/predue_le5_targeted_reasoning_var/train.jsonl",
+    "dev": "/Users/rajeshk/.openclaw/projects/slm/datasets/predue_le5_targeted_reasoning_var/dev.jsonl",
+    "eval": "/Users/rajeshk/.openclaw/projects/slm/datasets/predue_le5_targeted_reasoning_var/eval_holdout.jsonl",
+    "all": "/Users/rajeshk/.openclaw/projects/slm/datasets/predue_le5_targeted_reasoning_var/all.jsonl"
+  }
+}

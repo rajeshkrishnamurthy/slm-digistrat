@@ -1,0 +1,974 @@
+[
+  {
+    "case_id": "R201",
+    "input": {
+      "dpd_min": 16,
+      "dpd_max": 30,
+      "campaign_period_days": 10,
+      "more_information": "Keep cost-effective and practical."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Plan aligns tone and cadence to the campaign DPD window.",
+        "Action days are distributed to avoid early clustering and preserve follow-through.",
+        "Channel mix balances response potential with communication cost."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "SMS",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 16 to 30, aligned to mid policy.",
+            "tone_basis": "Moderate tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 1 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 16 to 30, aligned to mid policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 3 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 6,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 16 to 30, aligned to mid policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 6 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 10,
+          "channel": "SMS",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 16 to 30, aligned to mid policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 10 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "R202",
+    "input": {
+      "dpd_min": 20,
+      "dpd_max": 45,
+      "campaign_period_days": 15,
+      "more_information": "Can become firm near campaign end if needed."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Plan aligns tone and cadence to the campaign DPD window.",
+        "Action days are distributed to avoid early clustering and preserve follow-through.",
+        "Channel mix balances response potential with communication cost."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "SMS",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 20 to 45, aligned to mid policy.",
+            "tone_basis": "Moderate tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 1 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 20 to 45, aligned to mid policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 3 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 5,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 20 to 45, aligned to mid policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 5 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 7,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 20 to 45, aligned to mid policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 7 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 9,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 20 to 45, aligned to mid policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 9 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 11,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 20 to 45, aligned to mid policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 11 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 15,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 20 to 45, aligned to mid policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 15 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "R203",
+    "input": {
+      "dpd_min": 15,
+      "dpd_max": 25,
+      "campaign_period_days": 7,
+      "more_information": "Moderate to persuasive is acceptable."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Plan aligns tone and cadence to the campaign DPD window.",
+        "Action days are distributed to avoid early clustering and preserve follow-through.",
+        "Channel mix balances response potential with communication cost."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "SMS",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 15 to 25, aligned to mid policy.",
+            "tone_basis": "Moderate tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 1 is scheduled to keep cadence staggered across the 7-day window."
+          }
+        },
+        {
+          "day": 4,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 15 to 25, aligned to mid policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 4 is scheduled to keep cadence staggered across the 7-day window."
+          }
+        },
+        {
+          "day": 7,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 15 to 25, aligned to mid policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 7 is scheduled to keep cadence staggered across the 7-day window."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "R204",
+    "input": {
+      "dpd_min": 30,
+      "dpd_max": 45,
+      "campaign_period_days": 10,
+      "more_information": "Recovery focus with balanced tone."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Plan aligns tone and cadence to the campaign DPD window.",
+        "Action days are distributed to avoid early clustering and preserve follow-through.",
+        "Channel mix balances response potential with communication cost."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Moderate",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 30 to 45, aligned to mid policy.",
+            "tone_basis": "Moderate tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 1 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "SMS",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 30 to 45, aligned to mid policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 3 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 6,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 30 to 45, aligned to mid policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 6 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 10,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 30 to 45, aligned to mid policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 10 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "R301",
+    "input": {
+      "dpd_min": 46,
+      "dpd_max": 60,
+      "campaign_period_days": 10,
+      "more_information": "Recovery is important, cost secondary."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Plan aligns tone and cadence to the campaign DPD window.",
+        "Action days are distributed to avoid early clustering and preserve follow-through.",
+        "Channel mix balances response potential with communication cost.",
+        "Escalation is stronger in later stages for higher delinquency bands."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 46 to 60, aligned to high policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 1 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "SMS",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 46 to 60, aligned to high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 3 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 6,
+          "channel": "Email",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 46 to 60, aligned to high policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 6 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 10,
+          "channel": "WhatsApp",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 46 to 60, aligned to high policy.",
+            "tone_basis": "Urgent tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 10 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "R302",
+    "input": {
+      "dpd_min": 60,
+      "dpd_max": 89,
+      "campaign_period_days": 15,
+      "more_information": "Moderate is not needed; persuasive to firm preferred."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Plan aligns tone and cadence to the campaign DPD window.",
+        "Action days are distributed to avoid early clustering and preserve follow-through.",
+        "Channel mix balances response potential with communication cost.",
+        "Escalation is stronger in later stages for higher delinquency bands."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 60 to 89, aligned to high policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 1 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "SMS",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 60 to 89, aligned to high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 3 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 5,
+          "channel": "AI Call",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 60 to 89, aligned to high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 5 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 7,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 60 to 89, aligned to high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 7 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 9,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 60 to 89, aligned to high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 9 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 11,
+          "channel": "Email",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 60 to 89, aligned to high policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 11 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 15,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 60 to 89, aligned to high policy.",
+            "tone_basis": "Urgent tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 15 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "R303",
+    "input": {
+      "dpd_min": 46,
+      "dpd_max": 90,
+      "campaign_period_days": 15,
+      "more_information": "Overlap to high severity; escalate later."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Plan aligns tone and cadence to the campaign DPD window.",
+        "Action days are distributed to avoid early clustering and preserve follow-through.",
+        "Channel mix balances response potential with communication cost.",
+        "Escalation is stronger in later stages for higher delinquency bands."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "SMS",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 46 to 90, aligned to high policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 1 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 46 to 90, aligned to high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 3 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 5,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 46 to 90, aligned to high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 5 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 7,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 46 to 90, aligned to high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 7 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 9,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 46 to 90, aligned to high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 9 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 11,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 46 to 90, aligned to high policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 11 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 15,
+          "channel": "WhatsApp",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 46 to 90, aligned to high policy.",
+            "tone_basis": "Urgent tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 15 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "R304",
+    "input": {
+      "dpd_min": 75,
+      "dpd_max": 89,
+      "campaign_period_days": 10,
+      "more_information": "Push recovery in second half."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Plan aligns tone and cadence to the campaign DPD window.",
+        "Action days are distributed to avoid early clustering and preserve follow-through.",
+        "Channel mix balances response potential with communication cost.",
+        "Escalation is stronger in later stages for higher delinquency bands."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 75 to 89, aligned to high policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 1 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "SMS",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 75 to 89, aligned to high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 3 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 6,
+          "channel": "AI Call",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 75 to 89, aligned to high policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 6 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 10,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 75 to 89, aligned to high policy.",
+            "tone_basis": "Urgent tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 10 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "R401",
+    "input": {
+      "dpd_min": 90,
+      "dpd_max": 180,
+      "campaign_period_days": 30,
+      "more_information": "Defaulting customers; legal mention acceptable."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Plan aligns tone and cadence to the campaign DPD window.",
+        "Action days are distributed to avoid early clustering and preserve follow-through.",
+        "Channel mix balances response potential with communication cost.",
+        "Escalation is stronger in later stages for higher delinquency bands."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 180, aligned to very_high policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 1 is scheduled to keep cadence staggered across the 30-day window."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "SMS",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 180, aligned to very_high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 3 is scheduled to keep cadence staggered across the 30-day window."
+          }
+        },
+        {
+          "day": 5,
+          "channel": "AI Call",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 180, aligned to very_high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 5 is scheduled to keep cadence staggered across the 30-day window."
+          }
+        },
+        {
+          "day": 7,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 180, aligned to very_high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 7 is scheduled to keep cadence staggered across the 30-day window."
+          }
+        },
+        {
+          "day": 9,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 180, aligned to very_high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 9 is scheduled to keep cadence staggered across the 30-day window."
+          }
+        },
+        {
+          "day": 11,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 180, aligned to very_high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 11 is scheduled to keep cadence staggered across the 30-day window."
+          }
+        },
+        {
+          "day": 13,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 180, aligned to very_high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 13 is scheduled to keep cadence staggered across the 30-day window."
+          }
+        },
+        {
+          "day": 15,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 180, aligned to very_high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 15 is scheduled to keep cadence staggered across the 30-day window."
+          }
+        },
+        {
+          "day": 17,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 180, aligned to very_high policy.",
+            "tone_basis": "Urgent tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 17 is scheduled to keep cadence staggered across the 30-day window."
+          }
+        },
+        {
+          "day": 19,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 180, aligned to very_high policy.",
+            "tone_basis": "Urgent tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 19 is scheduled to keep cadence staggered across the 30-day window."
+          }
+        },
+        {
+          "day": 21,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 180, aligned to very_high policy.",
+            "tone_basis": "Urgent tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 21 is scheduled to keep cadence staggered across the 30-day window."
+          }
+        },
+        {
+          "day": 23,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 180, aligned to very_high policy.",
+            "tone_basis": "Urgent tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 23 is scheduled to keep cadence staggered across the 30-day window."
+          }
+        },
+        {
+          "day": 25,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 180, aligned to very_high policy.",
+            "tone_basis": "Urgent tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 25 is scheduled to keep cadence staggered across the 30-day window."
+          }
+        },
+        {
+          "day": 30,
+          "channel": "Email",
+          "tone": "Legal",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 180, aligned to very_high policy.",
+            "tone_basis": "Legal tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 30 is scheduled to keep cadence staggered across the 30-day window."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "R402",
+    "input": {
+      "dpd_min": 120,
+      "dpd_max": 365,
+      "campaign_period_days": 15,
+      "more_information": "Legal action acceptable for statutory reasons."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Plan aligns tone and cadence to the campaign DPD window.",
+        "Action days are distributed to avoid early clustering and preserve follow-through.",
+        "Channel mix balances response potential with communication cost.",
+        "Escalation is stronger in later stages for higher delinquency bands."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365, aligned to very_high policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 1 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "SMS",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365, aligned to very_high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 3 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 5,
+          "channel": "AI Call",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365, aligned to very_high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 5 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 7,
+          "channel": "Email",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365, aligned to very_high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 7 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 9,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365, aligned to very_high policy.",
+            "tone_basis": "Urgent tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 9 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 11,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365, aligned to very_high policy.",
+            "tone_basis": "Urgent tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 11 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        },
+        {
+          "day": 15,
+          "channel": "Email",
+          "tone": "Legal",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 120 to 365, aligned to very_high policy.",
+            "tone_basis": "Legal tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 15 is scheduled to keep cadence staggered across the 15-day window."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "R403",
+    "input": {
+      "dpd_min": 95,
+      "dpd_max": 140,
+      "campaign_period_days": 10,
+      "more_information": "Recovery first, stronger escalation allowed."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Plan aligns tone and cadence to the campaign DPD window.",
+        "Action days are distributed to avoid early clustering and preserve follow-through.",
+        "Channel mix balances response potential with communication cost.",
+        "Escalation is stronger in later stages for higher delinquency bands."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "SMS",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140, aligned to very_high policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 1 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 3,
+          "channel": "WhatsApp",
+          "tone": "Persuasive",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140, aligned to very_high policy.",
+            "tone_basis": "Persuasive tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 3 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 6,
+          "channel": "AI Call",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140, aligned to very_high policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 6 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        },
+        {
+          "day": 10,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 95 to 140, aligned to very_high policy.",
+            "tone_basis": "Urgent tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 10 is scheduled to keep cadence staggered across the 10-day window."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "R404",
+    "input": {
+      "dpd_min": 90,
+      "dpd_max": 95,
+      "campaign_period_days": 7,
+      "more_information": "Keep persuasive early and urgent later."
+    },
+    "output": {
+      "strategy_reasoning": [
+        "Plan aligns tone and cadence to the campaign DPD window.",
+        "Action days are distributed to avoid early clustering and preserve follow-through.",
+        "Channel mix balances response potential with communication cost.",
+        "Escalation is stronger in later stages for higher delinquency bands."
+      ],
+      "actions": [
+        {
+          "day": 1,
+          "channel": "WhatsApp",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 95, aligned to very_high policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 1 is scheduled to keep cadence staggered across the 7-day window."
+          }
+        },
+        {
+          "day": 4,
+          "channel": "SMS",
+          "tone": "Firm",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 95, aligned to very_high policy.",
+            "tone_basis": "Firm tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 4 is scheduled to keep cadence staggered across the 7-day window."
+          }
+        },
+        {
+          "day": 7,
+          "channel": "Email",
+          "tone": "Urgent",
+          "reasoning": {
+            "dpd_basis": "Campaign DPD window is 90 to 95, aligned to very_high policy.",
+            "tone_basis": "Urgent tone is selected because it is valid for this stage and day.",
+            "channel_basis": "Channel is chosen to balance engagement and communication cost for this segment.",
+            "timing_basis": "Day 7 is scheduled to keep cadence staggered across the 7-day window."
+          }
+        }
+      ]
+    }
+  }
+]

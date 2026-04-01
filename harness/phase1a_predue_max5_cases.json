@@ -1,0 +1,44 @@
+[
+  {
+    "case_id": "P5_01",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due pool. Soft reminders only."
+  },
+  {
+    "case_id": "P5_02",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due segment. Use a soft cadence across the campaign."
+  },
+  {
+    "case_id": "P5_03",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due users with past delinquency history."
+  },
+  {
+    "case_id": "P5_04",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due reminders. Keep this economical and non-intrusive."
+  },
+  {
+    "case_id": "P5_05",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due base with prior default behavior; keep communication controlled."
+  },
+  {
+    "case_id": "P5_06",
+    "dpd_min": 0,
+    "dpd_max": 0,
+    "campaign_period_days": 5,
+    "more_information": "Pre-due with history of default in past cycles. Cost still low priority."
+  }
+]

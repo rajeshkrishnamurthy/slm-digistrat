@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SLM Campaign Lab</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>SLM Campaign Lab</h1>
+      <p>
+        See the full pipeline end-to-end: input -> prompt -> small model output -> validator verdict.
+      </p>
+    </header>
+
+    <main class="layout">
+      <section class="panel controls">
+        <h2>Run Input</h2>
+
+        <label for="exampleSelect">Load Example</label>
+        <select id="exampleSelect">
+          <option value="">Custom input</option>
+        </select>
+
+        <div class="grid2">
+          <div>
+            <label for="dpdMin">DPD Min</label>
+            <input id="dpdMin" type="number" value="0" />
+          </div>
+          <div>
+            <label for="dpdMax">DPD Max</label>
+            <input id="dpdMax" type="number" value="30" />
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div>
+            <label for="periodDays">Campaign Days</label>
+            <input id="periodDays" type="number" value="7" />
+          </div>
+          <div>
+            <label for="retryCount">JSON Retries</label>
+            <input id="retryCount" type="number" min="0" value="1" />
+          </div>
+        </div>
+
+        <label for="modelName">Model</label>
+        <input id="modelName" type="text" value="qwen2.5:3b" />
+
+        <label for="runtimeSelect">Runtime</label>
+        <select id="runtimeSelect">
+          <option value="modal" selected>Modal (Eval-only)</option>
+          <option value="local">Local (Ollama)</option>
+        </select>
+
+        <div id="modalConfig" style="display: none">
+          <label for="modalAdapterPath">Modal Adapter Path</label>
+          <input
+            id="modalAdapterPath"
+            type="text"
+            value="/root/adapters/modal_peft_predue_le5_r1_concise_raw2"
+          />
+
+          <div class="grid2">
+            <div>
+              <label for="modalEvalCap">Modal Output Cap</label>
+              <input id="modalEvalCap" type="number" min="0" value="0" />
+            </div>
+            <div>
+              <label for="modalPromptMode">Modal Prompt Mode</label>
+              <select id="modalPromptMode">
+                <option value="concise">concise</option>
+                <option value="long">long</option>
+              </select>
+            </div>
+          </div>
+          <div class="hint">Set output cap to 0 for adaptive auto-cap by campaign days.</div>
+
+          <div class="grid2">
+            <div>
+              <label for="maxAttempts">Max Attempts</label>
+              <input id="maxAttempts" type="number" min="1" value="3" />
+            </div>
+            <div>
+              <label for="candidateCountK">Candidate Count (K)</label>
+              <input id="candidateCountK" type="number" min="1" value="1" />
+            </div>
+          </div>
+
+          <div class="grid2">
+            <div>
+              <label for="samplingProfile">Sampling Profile</label>
+              <select id="samplingProfile">
+                <option value="deterministic" selected>deterministic</option>
+                <option value="explore">explore</option>
+              </select>
+            </div>
+            <div></div>
+          </div>
+
+          <div class="checks">
+            <label class="check-item">
+              <input id="strictJsonOnly" type="checkbox" checked />
+              <span>Strict JSON Only</span>
+            </label>
+            <label class="check-item">
+              <input id="rejectTrailingText" type="checkbox" checked />
+              <span>Reject Trailing Text</span>
+            </label>
+            <label class="check-item">
+              <input id="enableRepair" type="checkbox" checked />
+              <span>Enable Format Repair</span>
+            </label>
+          </div>
+        </div>
+
+        <label for="moreInfo">More Information</label>
+        <textarea id="moreInfo" rows="4">Keep it cost-effective.</textarea>
+
+        <button id="runBtn" type="button">Run Pipeline</button>
+
+        <div id="runMeta" class="meta"></div>
+      </section>
+
+      <section class="panel timeline">
+        <h2>Pipeline Status</h2>
+        <ol>
+          <li><span id="s1" class="badge idle">1</span> Input normalized</li>
+          <li><span id="s2" class="badge idle">2</span> Prompt assembled</li>
+          <li><span id="s3" class="badge idle">3</span> SLM generated JSON</li>
+          <li><span id="s4" class="badge idle">4</span> Validator completed</li>
+        </ol>
+        <div id="finalVerdict" class="verdict idle">Waiting</div>
+      </section>
+
+      <section class="panel stretch">
+        <h2>Derived Constraints</h2>
+        <pre id="constraintsView" class="code">(Run to view computed constraints)</pre>
+      </section>
+
+      <section class="panel stretch">
+        <h2>Prompt Used</h2>
+        <pre id="promptView" class="code">(Run to view full prompt)</pre>
+      </section>
+
+      <section class="panel stretch">
+        <h2>Model Output (Raw)</h2>
+        <pre id="rawView" class="code">(Run to view raw model output)</pre>
+      </section>
+
+      <section class="panel stretch">
+        <h2>Model Output (Parsed JSON)</h2>
+        <pre id="jsonView" class="code">(Run to view parsed JSON)</pre>
+      </section>
+
+      <section class="panel stretch">
+        <h2>Validator Result</h2>
+        <div id="validationHeader" class="status idle">No run yet</div>
+        <ul id="errorList" class="errors"></ul>
+      </section>
+
+      <section class="panel stretch">
+        <h2>Quality Score</h2>
+        <div id="scoreHeader" class="status idle">No run yet</div>
+        <div id="scoreMeta" class="meta"></div>
+        <h3>Category Scores</h3>
+        <pre id="scoreCategoryView" class="code">(Run to view score categories)</pre>
+        <h3>Failed Checks</h3>
+        <ul id="scoreFailures" class="errors"></ul>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

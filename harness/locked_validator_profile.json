@@ -1,0 +1,5 @@
+{
+  "name": "formula_action_cap_max_only",
+  "notes": "Ignores message-day min/max checks; no max-actions enforcement in this profile.",
+  "formula": "none"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "phase2_all_bands_v2",
+  "seed": 42,
+  "total_count": 600,
+  "train_count": 480,
+  "dev_count": 60,
+  "eval_count": 60,
+  "counts_by_band": {
+    "mid": 120,
+    "low": 120,
+    "pre_due": 120,
+    "very_high": 120,
+    "high": 120
+  },
+  "rejected_count": 0,
+  "top_rejection_reasons": [],
+  "files": {
+    "all": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase2_all_bands_v2/all_phase2_v2.jsonl",
+    "train": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase2_all_bands_v2/train_phase2_v2.jsonl",
+    "dev": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase2_all_bands_v2/dev_phase2_v2.jsonl",
+    "eval": "/Users/rajeshk/.openclaw/projects/slm/datasets/phase2_all_bands_v2/eval_phase2_v2_holdout.jsonl"
+  }
+}

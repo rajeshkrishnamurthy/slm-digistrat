@@ -1,0 +1,272 @@
+[
+  {
+    "case_id": "L015_001",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 5,
+      "more_information": "Avoid over-spam and keep cadence practical."
+    }
+  },
+  {
+    "case_id": "L015_002",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 6,
+      "more_information": "Pre-due customers. Keep communication gentle and reminder based."
+    }
+  },
+  {
+    "case_id": "L015_003",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 7,
+      "more_information": "Pre-due customers. Keep communication gentle and reminder based."
+    }
+  },
+  {
+    "case_id": "L015_004",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 5,
+      "more_information": "Avoid over-spam and keep cadence practical."
+    }
+  },
+  {
+    "case_id": "L015_005",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 6,
+      "more_information": "Pre-due segment. Use a soft cadence across the campaign."
+    }
+  },
+  {
+    "case_id": "L015_006",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 7,
+      "more_information": "Pre-due reminders. Keep this economical and non-intrusive."
+    }
+  },
+  {
+    "case_id": "L015_007",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 5,
+      "more_information": "Pre-due reminders. Keep this economical and non-intrusive."
+    }
+  },
+  {
+    "case_id": "L015_008",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 6,
+      "more_information": "Pre-due reminders. Keep this economical and non-intrusive."
+    }
+  },
+  {
+    "case_id": "L015_009",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 7,
+      "more_information": "Avoid over-spam and keep cadence practical."
+    }
+  },
+  {
+    "case_id": "L015_010",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 5,
+      "more_information": "Pre-due customers. Keep communication gentle and reminder based."
+    }
+  },
+  {
+    "case_id": "L015_011",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 6,
+      "more_information": "Pre-due with history of default in past cycles. Cost still low priority."
+    }
+  },
+  {
+    "case_id": "L015_012",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 7,
+      "more_information": "Pre-due with history of default in past cycles. Cost still low priority."
+    }
+  },
+  {
+    "case_id": "L015_013",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 5,
+      "more_information": "Pre-due with history of default in past cycles. Cost still low priority."
+    }
+  },
+  {
+    "case_id": "L015_014",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 6,
+      "more_information": "Pre-due users with past delinquency history."
+    }
+  },
+  {
+    "case_id": "L015_015",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 0,
+      "campaign_period_days": 7,
+      "more_information": "Pre-due with history of default in past cycles. Cost still low priority."
+    }
+  },
+  {
+    "case_id": "L015_016",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 12,
+      "campaign_period_days": 7,
+      "more_information": "Low DPD segment. Keep it practical and cost-aware."
+    }
+  },
+  {
+    "case_id": "L015_017",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 6,
+      "campaign_period_days": 5,
+      "more_information": "Low DPD segment. Keep it practical and cost-aware."
+    }
+  },
+  {
+    "case_id": "L015_018",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 9,
+      "campaign_period_days": 6,
+      "more_information": "Low DPD users. Use gentle to moderate progression only."
+    }
+  },
+  {
+    "case_id": "L015_019",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 14,
+      "campaign_period_days": 7,
+      "more_information": "Balance reach and cost."
+    }
+  },
+  {
+    "case_id": "L015_020",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 6,
+      "campaign_period_days": 5,
+      "more_information": "Balance reach and cost."
+    }
+  },
+  {
+    "case_id": "L015_021",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 9,
+      "campaign_period_days": 6,
+      "more_information": "Avoid over-spam and keep cadence practical."
+    }
+  },
+  {
+    "case_id": "L015_022",
+    "input": {
+      "dpd_min": 0,
+      "dpd_max": 14,
+      "campaign_period_days": 7,
+      "more_information": "Keep it cost-effective."
+    }
+  },
+  {
+    "case_id": "L015_023",
+    "input": {
+      "dpd_min": 4,
+      "dpd_max": 11,
+      "campaign_period_days": 5,
+      "more_information": "Balance reach and cost."
+    }
+  },
+  {
+    "case_id": "L015_024",
+    "input": {
+      "dpd_min": 5,
+      "dpd_max": 5,
+      "campaign_period_days": 6,
+      "more_information": "Keep communication professional and reminder based."
+    }
+  },
+  {
+    "case_id": "L015_025",
+    "input": {
+      "dpd_min": 3,
+      "dpd_max": 14,
+      "campaign_period_days": 7,
+      "more_information": "Keep it cost-effective."
+    }
+  },
+  {
+    "case_id": "L015_026",
+    "input": {
+      "dpd_min": 6,
+      "dpd_max": 10,
+      "campaign_period_days": 5,
+      "more_information": "Low DPD users. Use gentle to moderate progression only."
+    }
+  },
+  {
+    "case_id": "L015_027",
+    "input": {
+      "dpd_min": 4,
+      "dpd_max": 9,
+      "campaign_period_days": 6,
+      "more_information": "Low DPD segment. Keep it practical and cost-aware."
+    }
+  },
+  {
+    "case_id": "L015_028",
+    "input": {
+      "dpd_min": 2,
+      "dpd_max": 8,
+      "campaign_period_days": 7,
+      "more_information": "Low DPD segment. Keep it practical and cost-aware."
+    }
+  },
+  {
+    "case_id": "L015_029",
+    "input": {
+      "dpd_min": 6,
+      "dpd_max": 11,
+      "campaign_period_days": 5,
+      "more_information": "Balance reach and cost."
+    }
+  },
+  {
+    "case_id": "L015_030",
+    "input": {
+      "dpd_min": 5,
+      "dpd_max": 5,
+      "campaign_period_days": 6,
+      "more_information": "Avoid over-spam and keep cadence practical."
+    }
+  }
+]

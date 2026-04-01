@@ -147,10 +147,18 @@ def build_full_prompt(
 
 def build_concise_modal_prompt(input_payload: Dict[str, Any]) -> str:
     return (
-        "You are a digital communication strategist for debt collection campaigns. "
-        "Return strict JSON only with keys strategy_reasoning and actions. "
-        "Use only allowed channels and tones for pre_due and low DPD campaigns. "
-        "Keep action days staggered across campaign duration.\n\n"
+        "You are a digital communication strategist for debt collection campaigns.\n"
+        "Return exactly one JSON object only. No markdown. No prose. No leading or trailing text.\n"
+        "Segment classification rule: pre-due applies only when dpd_min=0 and dpd_max=0.\n"
+        "If dpd_min>0 or dpd_max>0, do not describe the segment as pre-due anywhere in the output.\n"
+        "Top-level keys must be exactly: strategy_reasoning, actions.\n"
+        "strategy_reasoning must be an array with 3 to 5 short strings.\n"
+        "actions must be an array of objects with exactly keys: day, channel, tone, reasoning.\n"
+        "Allowed channel enum (exact casing): Email | SMS | WhatsApp | AI Call.\n"
+        "Allowed tone enum (exact casing): Soft | Moderate | Persuasive | Firm | Urgent | Legal.\n"
+        "reasoning must be an object with exactly keys: dpd_basis, tone_basis, channel_basis, timing_basis.\n"
+        "All reasoning fields must be non-empty short sentences.\n"
+        "Keep message days staggered across campaign duration and respect policy constraints.\n\n"
         "Input JSON:\n"
         f"{json.dumps(input_payload, ensure_ascii=True)}\n\n"
         "Output JSON:"

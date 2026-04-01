@@ -35,6 +35,42 @@ LEGAL_ALLOWED_KEYWORDS = [
     "acceptable to mention legal",
 ]
 
+PRE_DUE_TEXT_MARKERS = [
+    "pre-due",
+    "pre due",
+    "predue",
+]
+
+PAST_DUE_TEXT_MARKERS = [
+    "past-due",
+    "past due",
+    "post-due",
+    "post due",
+    "postdue",
+]
+
+NEGATED_PRE_DUE_TEXT_MARKERS = [
+    "not pre-due",
+    "not pre due",
+    "non pre-due",
+    "non pre due",
+    "no longer pre-due",
+    "no longer pre due",
+]
+
+NEGATED_PAST_DUE_TEXT_MARKERS = [
+    "not past-due",
+    "not past due",
+    "non past-due",
+    "non past due",
+    "no longer past-due",
+    "no longer past due",
+    "not post-due",
+    "not post due",
+    "non post-due",
+    "non post due",
+]
+
 class DuplicateKeyError(ValueError):
     pass
 
@@ -82,6 +118,64 @@ def normalized_text(value: object) -> str:
 
 def text_has_any(haystack: str, needles: List[str]) -> bool:
     return any(n in haystack for n in needles)
+
+
+def _collect_reasoning_texts(output_json: Dict) -> List[tuple[str, str]]:
+    texts: List[tuple[str, str]] = []
+    strategy = output_json.get("strategy_reasoning")
+    if isinstance(strategy, list):
+        for i, item in enumerate(strategy):
+            if isinstance(item, str):
+                texts.append((f"strategy_reasoning[{i}]", item))
+
+    actions = output_json.get("actions")
+    if isinstance(actions, list):
+        for i, action in enumerate(actions):
+            if not isinstance(action, dict):
+                continue
+            reasoning = action.get("reasoning")
+            if not isinstance(reasoning, dict):
+                continue
+            for key in REQUIRED_REASONING_KEYS:
+                value = reasoning.get(key)
+                if isinstance(value, str):
+                    texts.append((f"actions[{i}].reasoning.{key}", value))
+    return texts
+
+
+def _segment_phrase_conflicts(text: str, expect_pre_due: bool) -> bool:
+    norm = normalized_text(text)
+    if not norm:
+        return False
+
+    if expect_pre_due:
+        mentions_past_due = text_has_any(norm, PAST_DUE_TEXT_MARKERS)
+        mentions_negated_past_due = text_has_any(norm, NEGATED_PAST_DUE_TEXT_MARKERS)
+        return mentions_past_due and not mentions_negated_past_due
+
+    mentions_pre_due = text_has_any(norm, PRE_DUE_TEXT_MARKERS)
+    mentions_negated_pre_due = text_has_any(norm, NEGATED_PRE_DUE_TEXT_MARKERS)
+    return mentions_pre_due and not mentions_negated_pre_due
+
+
+def segment_classification_errors(input_json: Dict, output_json: Dict) -> List[str]:
+    errors: List[str] = []
+    dpd_min = input_json.get("dpd_min")
+    dpd_max = input_json.get("dpd_max")
+    if not is_int(dpd_min) or not is_int(dpd_max):
+        return errors
+
+    expect_pre_due = dpd_min == 0 and dpd_max == 0
+    expected_label = (
+        "pre-due terminology" if expect_pre_due else "past-due/low-dpd terminology (not pre-due)"
+    )
+
+    for path, text in _collect_reasoning_texts(output_json):
+        if _segment_phrase_conflicts(text, expect_pre_due):
+            errors.append(
+                f"{path} segment mismatch: expected {expected_label} for input DPD window"
+            )
+    return errors
 
 
 def detect_policy_band(dpd_min: int, dpd_max: int, more_information: str) -> str:
@@ -344,6 +438,8 @@ def validate(input_json: Dict, output_json: Dict) -> List[str]:
                     f"legal-action rule failed: day {day} has Legal via {channel} but no same-day Legal Email"
                 )
 
+    errors.extend(segment_classification_errors(input_json, output_json))
+
     return errors
 
 
@@ -589,6 +685,14 @@ def score_output(
     )
 
     band = detect_policy_band(dpd_min, dpd_max, more_information)
+    segment_errors = segment_classification_errors(input_json, output_json)
+    _record_check(
+        scorecard,
+        "policy",
+        "segment_classification_consistency",
+        len(segment_errors) == 0,
+        segment_errors[0] if segment_errors else "Segment terminology is consistent with input DPD window.",
+    )
     prev_day = None
     legal_rows = []
 

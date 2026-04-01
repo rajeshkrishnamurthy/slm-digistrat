@@ -263,8 +263,18 @@ def adaptive_token_cap(campaign_period_days: int) -> int:
     return 850
 
 
-def stricter_regen_token_cap(current_cap: int) -> int:
-    return max(220, int(current_cap * 0.85))
+def next_retry_token_cap(current_cap: int, initial_cap: int, last_error_code: str) -> int:
+    parse_like_errors = {
+        "parse_empty_output",
+        "parse_markdown_fence",
+        "parse_invalid_json",
+        "parse_trailing_text",
+        "repair_no_json_object",
+        "repair_no_content",
+    }
+    if last_error_code in parse_like_errors:
+        return max(current_cap, initial_cap)
+    return current_cap
 
 
 def normalize_input_case(row: Dict[str, Any]) -> Tuple[str, Dict[str, Any]]:
@@ -324,10 +334,18 @@ def load_prompt_completion_rows(path: Path) -> List[Dict[str, str]]:
 
 def build_concise_prompt(input_payload: Dict[str, Any]) -> str:
     return (
-        "You are a digital communication strategist for debt collection campaigns. "
-        "Return strict JSON only with keys strategy_reasoning and actions. "
-        "Use only allowed channels and tones for pre_due and low DPD campaigns. "
-        "Keep action days staggered across campaign duration.\n\n"
+        "You are a digital communication strategist for debt collection campaigns.\n"
+        "Return exactly one JSON object only. No markdown. No prose. No leading or trailing text.\n"
+        "Segment classification rule: pre-due applies only when dpd_min=0 and dpd_max=0.\n"
+        "If dpd_min>0 or dpd_max>0, do not describe the segment as pre-due anywhere in the output.\n"
+        "Top-level keys must be exactly: strategy_reasoning, actions.\n"
+        "strategy_reasoning must be an array with 3 to 5 short strings.\n"
+        "actions must be an array of objects with exactly keys: day, channel, tone, reasoning.\n"
+        "Allowed channel enum (exact casing): Email | SMS | WhatsApp | AI Call.\n"
+        "Allowed tone enum (exact casing): Soft | Moderate | Persuasive | Firm | Urgent | Legal.\n"
+        "reasoning must be an object with exactly keys: dpd_basis, tone_basis, channel_basis, timing_basis.\n"
+        "All reasoning fields must be non-empty short sentences.\n"
+        "Keep message days staggered across campaign duration and respect policy constraints.\n\n"
         "Input JSON:\n"
         f"{json.dumps(input_payload, ensure_ascii=True)}\n\n"
         "Output JSON:"
@@ -822,16 +840,18 @@ def main(
             "candidate_metadata": None,
         }
 
-    def build_stricter_prompt(base_prompt_text: str, last_error_code: str, last_error_detail: str) -> str:
+    def build_stricter_prompt(base_prompt_text: str, last_error_code: str) -> str:
         return (
             f"{base_prompt_text}\n\n"
             "RETRY MODE (STRICTER)\n"
             "- Return exactly one JSON object only.\n"
             "- No markdown, no prose, no trailing text.\n"
+            "- Start output with '{' and end with '}'.\n"
             "- Do not use placeholder tokens.\n"
             "- Do not emit duplicate keys.\n"
+            "- Use only the exact enum casing required.\n"
+            "- Do not output retry notes, diagnostics, or bullet points.\n"
             f"- Previous error code: {last_error_code}\n"
-            f"- Previous error detail: {last_error_detail[:220]}\n"
         )
 
     def evaluate_output(input_payload: Dict[str, Any], raw_output: str) -> Dict[str, Any]:
@@ -1094,10 +1114,12 @@ def main(
                 state["attempts_used"] = attempt_index
                 if attempt_index < max_attempts:
                     state["current_prompt"] = build_stricter_prompt(
-                        state["base_prompt"], state["last_error_code"], state["last_error_detail"]
+                        state["base_prompt"], state["last_error_code"]
                     )
-                    state["current_max_new_tokens"] = stricter_regen_token_cap(
-                        int(state["current_max_new_tokens"])
+                    state["current_max_new_tokens"] = next_retry_token_cap(
+                        int(state["current_max_new_tokens"]),
+                        int(state["initial_max_new_tokens"]),
+                        str(state["last_error_code"]),
                     )
                     next_pending.append(case_id)
                 continue
@@ -1307,10 +1329,12 @@ def main(
 
             if attempt_index < max_attempts:
                 state["current_prompt"] = build_stricter_prompt(
-                    state["base_prompt"], state["last_error_code"], state["last_error_detail"]
+                    state["base_prompt"], state["last_error_code"]
                 )
-                state["current_max_new_tokens"] = stricter_regen_token_cap(
-                    int(state["current_max_new_tokens"])
+                state["current_max_new_tokens"] = next_retry_token_cap(
+                    int(state["current_max_new_tokens"]),
+                    int(state["initial_max_new_tokens"]),
+                    str(state["last_error_code"]),
                 )
                 next_pending.append(case_id)
 
